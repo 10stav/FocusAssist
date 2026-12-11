@@ -15,7 +15,7 @@ A phone-detox focus timer for iOS, built with Swift and SwiftUI for CPSC 411. Se
 
 ## Architecture
 
-SwiftUI with MVVM. No third-party packages, only Apple frameworks (SwiftUI, SwiftData, Charts, UserNotifications, ActivityKit).
+SwiftUI with MVVM. No third-party packages, only Apple frameworks (SwiftUI, SwiftData, Charts, UserNotifications).
 
 | Folder | What is in it |
 | --- | --- |
@@ -57,6 +57,5 @@ No keys, accounts or packages are needed.
 
 - Strict mode only detects leaving the app. Blocking other apps needs Apple's Screen Time (FamilyControls) entitlement, a paid developer account and a real iPhone, so it is not implemented.
 - ZenQuotes is rate limited, so a quote can fail to load if many sessions are started quickly. The saved batch and the Retry button cover this.
-- Quote matching is simple word overlap within the downloaded batch. An optional AI ranking backend (`AIService`, and the Backend URL field in Settings) is in the code but is off unless a backend URL is entered.
-- The Live Activity code (`LiveActivityService`) is in the app, but the Widget Extension target that displays it on the lock screen is not included yet.
+- Quote matching is simple word overlap within the downloaded batch, so a matching quote only shows when the batch happens to contain one.
 - Data stays on one device. There is no account or sync.
