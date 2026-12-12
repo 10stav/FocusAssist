@@ -17,12 +17,15 @@ A phone-detox focus timer for iOS, built with Swift and SwiftUI for CPSC 411. Se
 
 SwiftUI with MVVM. No third-party packages, only Apple frameworks (SwiftUI, SwiftData, Charts, UserNotifications).
 
-| Folder | What is in it |
+| File | What is in it |
 | --- | --- |
-| `Models` | Data types: `FocusSession`, `TaskItem`, `NoteItem`, `FavoriteQuote` (SwiftData models), `Quote`, `AuthorBio`, `BookSuggestion`, and the enums `SessionState`, `AppearanceMode`, `DashboardModule` |
-| `Services` | Network and system code: `QuoteService`, `QuotePool`, `WikipediaService`, `OpenLibraryService`, `NotificationService`, `FocusStats` |
-| `ViewModels` | `SessionViewModel`, which runs the timer |
-| `Views` | One file per screen, plus the dashboard cards |
+| `FocusAssistApp.swift` | App entry point (`FocusAssistApp`) and the tab bar (`RootView`) |
+| `FocusPage.swift` | Focus tab: `HomeView`, `SessionView`, `SessionViewModel` (runs the timer), `SessionState`, the dashboard cards (`StatCard`, `QuoteCard`, `DashboardEditorView`, `DashboardModule`, `FocusStats`) and `NotificationService` |
+| `TasksPage.swift` | Tasks tab: `TasksView`, `NotesView`, and the SwiftData models `TaskItem` and `NoteItem` |
+| `HistoryPage.swift` | History tab: `HistoryView` and the SwiftData model `FocusSession` |
+| `QuotesPage.swift` | Quotes tab: `QuotesView`, `SavedQuotesView`, `ForYouView`, `AuthorBioView`, and the SwiftData model `FavoriteQuote` |
+| `SettingsPage.swift` | Settings tab: `SettingsView` and the `AppearanceMode` enum |
+| `APICalls.swift` | Network code: `QuoteService`, `QuotePool`, `WikipediaService`, `OpenLibraryService`, and the data types `Quote`, `AuthorBio`, `BookSuggestion`, `QuoteContext` |
 
 ## APIs
 
